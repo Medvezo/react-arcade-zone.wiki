@@ -52,5 +52,5 @@ JavScript:
 
 Architecture:
 
-Ensure DRY principles: avoid duplicating code more than twice.
-Check that functions, classes, or components are not overly large. 
+- Ensure DRY principles: avoid duplicating code more than twice.
+- Check that functions, classes, or components are not overly large. 
