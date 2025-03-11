@@ -1,0 +1,1 @@
+This page is dedicated to test MR/PR review tools and doesn't contain any valuable information about this repo
